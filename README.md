@@ -60,7 +60,7 @@ In the build so far, on the Mac:
 | --- | --- |
 | Foundations | Done · November 2026: a Rust core under a native Mac app; files shown in their colours and followed live; tabs and line numbers; marks and notes that follow their lines, every marked file in one panel; marks whose lines were deleted, kept aside to put back; Hold, Follow and Pause, how live each tab is, with each place a save changed marked apart |
 | Workspaces, Open in your IDE, knowing the file | Done · November 2026: workspaces; Open in your IDE at the line you are reading; what is working on the file; what last opened or touched it, and its earlier versions against now |
-| Ready to release on the Mac | Under way · December 2026: signed with Apple's Developer ID and notarized, with its icon; next a direct download, then the Mac App Store |
+| Ready to release on the Mac | Under way · December 2026: signed with Apple's Developer ID and notarized, with its icon; a 14-day trial and a licence for your Macs; next the direct download from seecode.app, then the Mac App Store |
 | Windows and Linux | Planned |
 
 ## Get Involved
