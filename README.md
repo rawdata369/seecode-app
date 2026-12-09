@@ -4,7 +4,7 @@
 
 seeCode shows a file in its syntax and keeps showing it as it changes, while your IDE or an agent works on it somewhere else. It is a viewer, not an editor: it cannot change the file you are looking at. Mark the lines that matter and write notes on them; they stay with seeCode, follow their lines as the file changes, and never go into your file. For the Mac first, then Windows, then Linux.
 
-**In development** · No release date yet
+**Version 0.1** · for Macs with Apple Silicon · [Download it from seecode.app](https://seecode.app), free for 14 days
 
 > This repository is seeCode's public home: screenshots, progress, and a place for your questions and ideas. The app's source code is private while we build it.
 
@@ -22,7 +22,7 @@ seeCode shows a file in its syntax and keeps showing it as it changes, while you
 - **Know the file**: whether it is open somewhere else, and its history on your system
 
 ## What's Built So Far
-In the build so far, on the Mac:
+In seeCode 0.1, on the Mac:
 - **Open a file** and see it in its colours, in 220 languages, with line numbers, in light or dark
 - **Watch it change**: edits made in your editor or by an agent appear as they are saved, and the screen stays on the lines you were reading; a bar beside the line numbers shows what the last save changed
 - **Choose how live each tab is**: Hold keeps your place; Follow goes to each change once the agent stops writing (and you let go of the mouse) and lights it; Pause freezes the view and counts the changes waiting, landing them all when you resume
@@ -77,7 +77,7 @@ In the build so far, on the Mac:
 | --- | --- |
 | Foundations | Done · November 2026: a Rust core under a native Mac app; files shown in their colours and followed live; tabs and line numbers; marks and notes that follow their lines, every marked file in one panel; marks whose lines were deleted, kept aside to put back; Hold, Follow and Pause, how live each tab is, with each place a save changed marked apart |
 | Workspaces, Open in your IDE, knowing the file | Done · November 2026: workspaces; Open in your IDE at the line you are reading; what is working on the file; what last opened or touched it, and its earlier versions against now |
-| Ready to release on the Mac | Under way · December 2026: signed with Apple's Developer ID and notarized, with its icon; a 14-day trial and a licence for your Macs; a workspace that shows your agent's progress, and marks your agent can read; themes, fonts and sizes; next the direct download from seecode.app, then the Mac App Store |
+| Ready to release on the Mac | Under way · December 2026: signed with Apple's Developer ID and notarized, with its icon; a 14-day trial and a licence for your Macs; a workspace that shows your agent's progress, and marks your agent can read; themes, fonts and sizes; your windows back as you left them; **version 0.1 out** as a direct download from seecode.app; next the Mac App Store |
 | Windows and Linux | Planned |
 
 ## Get Involved
