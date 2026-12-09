@@ -27,6 +27,7 @@ In the build so far, on the Mac:
 - **Watch it change**: edits made in your editor or by an agent appear as they are saved, and the screen stays on the lines you were reading; a bar beside the line numbers shows what the last save changed
 - **Choose how live each tab is**: Hold keeps your place; Follow goes to each change once the agent stops writing (and you let go of the mouse) and lights it; Pause freezes the view and counts the changes waiting, landing them all when you resume
 - **Open many files in tabs**: a tab shows a dot when its file changed while you were looking at another
+- **Choose how code looks**: six themes, each with a light and a dark side that follow your Mac (seeCode, GitHub, Solarized, One Half, Gruvbox, Catppuccin); SF Mono or any fixed-width font on your Mac; ⌘+ and ⌘− for the size, in View and in Settings
 - **Select and copy** the text; there is no way to type into it
 - **Open large files**: a 100,000-line file opens at once
 - **Mark lines**: click or drag down their numbers. A mark stays with its lines as the file changes around it; if some of its lines change, it stays with the rest, turns orange and says so, and you can attach it where it belongs
@@ -57,6 +58,17 @@ In the build so far, on the Mac:
 
 *A function added from outside the app, and the marks moving down with their lines; a note on a mark; a marked block changed, flagged orange; and every marked file in the panel, open or not. November 2026, work in progress.*
 
+<p>
+  <img src="media/workspace.png" width="49%" alt="A workspace while an agent works in it: the Changes list with each file and Claude Code, git's letters and the fading dots">
+  <img src="media/follow-workspace.png" width="49%" alt="Follow Workspace: the file the agent just wrote opened at the test it added">
+</p>
+<p>
+  <img src="media/history.png" width="49%" alt="The History panel: the file's last commit against now, the agent's new function added">
+  <img src="media/working-here.png" width="49%" alt="The status line's Claude Code working here, and the list it opens">
+</p>
+
+*Watching an agent work: the Changes list with what was working there and git's letters; Follow Workspace opening each file as it is written; a file's history with its last commit against now; and what is working in the file's folder. December 2026, work in progress.*
+
 ![The same in light mode: Python with two marks, one with a note](media/light.png)
 *In light mode: Python with two marks and a note.*
 
@@ -65,7 +77,7 @@ In the build so far, on the Mac:
 | --- | --- |
 | Foundations | Done · November 2026: a Rust core under a native Mac app; files shown in their colours and followed live; tabs and line numbers; marks and notes that follow their lines, every marked file in one panel; marks whose lines were deleted, kept aside to put back; Hold, Follow and Pause, how live each tab is, with each place a save changed marked apart |
 | Workspaces, Open in your IDE, knowing the file | Done · November 2026: workspaces; Open in your IDE at the line you are reading; what is working on the file; what last opened or touched it, and its earlier versions against now |
-| Ready to release on the Mac | Under way · December 2026: signed with Apple's Developer ID and notarized, with its icon; a 14-day trial and a licence for your Macs; a workspace that shows your agent's progress, and marks your agent can read; next the direct download from seecode.app, then the Mac App Store |
+| Ready to release on the Mac | Under way · December 2026: signed with Apple's Developer ID and notarized, with its icon; a 14-day trial and a licence for your Macs; a workspace that shows your agent's progress, and marks your agent can read; themes, fonts and sizes; next the direct download from seecode.app, then the Mac App Store |
 | Windows and Linux | Planned |
 
 ## Get Involved
